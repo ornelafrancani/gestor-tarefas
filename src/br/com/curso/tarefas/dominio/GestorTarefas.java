@@ -69,6 +69,7 @@ public class GestorTarefas {
                 quantidade++;
             }
         }
+        
         return quantidade;
     }
 
