@@ -45,6 +45,14 @@ public String obterTitulo() {
     return titulo;
 }
 
+public String obterDescricao() {
+    return descricao;
+}
+
+public LocalDate obterDataLimite() {
+       return dataLimite;
+}
+
 public int obterEstimativaHoras() {
     return estimativaHoras;
 }
@@ -115,6 +123,7 @@ public String obterSituacao() {
     } else {
         return "PENDENTE";
     }
+    
     
   }
 
